@@ -1,0 +1,18 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editor settings
+.vscode/
+
+# OS clutter
+Thumbs.db
+.DS_Store
+
+# Large generated artifacts that should not be committed
+Results/K_train.npy
+Results/K_test.npy

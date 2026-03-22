@@ -1,0 +1,17 @@
+name: qsar-pki-d2r
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyter
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - rdkit
+  - xgboost
+  - tensorflow
+  - pip
+  - pip:
+      - optuna
+      - joblib
